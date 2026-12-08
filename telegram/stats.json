@@ -1,10 +1,10 @@
 {
-  "total_trades": 37,
-  "total_R": 7.0,
-  "win_rate": 27.0,
-  "month_trades": 31,
-  "month_R": 12.0,
-  "month_win_rate": 32.3,
+  "total_trades": 39,
+  "total_R": 10.0,
+  "win_rate": 28.2,
+  "month_trades": 33,
+  "month_R": 15.0,
+  "month_win_rate": 33.3,
   "start_date": "2026-11-03T19:30:55-05:00",
-  "last_trade": "2026-12-07T11:00:15-05:00"
+  "last_trade": "2026-12-08T02:20:03-05:00"
 }
